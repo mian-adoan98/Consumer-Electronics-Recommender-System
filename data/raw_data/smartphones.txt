@@ -1,0 +1,4 @@
+Smartphone_item;Link;;;
+Smartphone;https://www.amazon.com.be/s?k=smartphone&crid=1GECVU40LHT8&sprefix=smartphone%2Caps%2C737&ref=nb_sb_noss_2;;;
+Smartphone;https://www.vandenborre.be/zoekresultaat?query=smartphones;;;
+Smartphone;https://www.orange.be/fr/appareils/smartphones-gsm;;;

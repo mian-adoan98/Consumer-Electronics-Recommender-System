@@ -1,0 +1,4 @@
+Laptop_items;Link;;;
+Laptops;https://www.amazon.com.be/s?k=laptops&crid=6RCFIIHDS1WW&sprefix=laptops%2Caps%2C190&ref=nb_sb_noss_1;;;
+Laptops;https://www.vandenborre.be/zoekresultaat?query=laptops;;;
+Laptops;https://www.bol.com/be/nl/l/laptops/4770/?bltgh=ce060adb-3bf9-44eb-9451-9d19dad3a436.breadCrumb.1;;;

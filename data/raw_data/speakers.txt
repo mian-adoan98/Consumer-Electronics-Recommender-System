@@ -1,0 +1,4 @@
+Name_item;Link;
+Speakers;https://be.jbl.com/speakers/;;;
+Speakers;https://www.amazon.com.be/s?k=speaker&crid=2R2RYX4EYP78M&sprefix=speaker%2Caps%2C192&ref=nb_sb_noss_1;;;
+Speakers;https://www.vandenborre.be/zoekresultaat?query=speaker;;;

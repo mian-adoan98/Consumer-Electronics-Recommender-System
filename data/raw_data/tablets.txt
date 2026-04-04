@@ -1,0 +1,4 @@
+Tablet_items;Link;;;
+Tablets;https://www.amazon.com.be/s?k=tablets&crid=2346L86UW7J5G&sprefix=tablets%2Caps%2C258&ref=nb_sb_noss_1;;;
+Tablets;https://www.vandenborre.be/zoekresultaat?query=tablets;;;
+Tablets;https://www.bol.com/be/nl/s/?searchtext=tablets;;;
